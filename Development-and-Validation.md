@@ -31,7 +31,7 @@ The older README's npm ci instruction is not directly reproducible from this che
 
 ## Current release gates
 
-1. Native non-debug fresh demo challenge, then save/reload.
+1. Complete native demo gameplay and save/reload checks. Challenge-world startup is now recorded as user-confirmed in dfff6e6.
 2. Preserved save loaded with the final matching runtime.
 3. Decide/fix the DemoReady old-world-name gate for intended challenge delivery defaults and starter cash.
 4. Reconcile the historical asset checks and stale documentation before claiming full validation.
@@ -40,7 +40,7 @@ The older README's npm ci instruction is not directly reproducible from this che
 
 Targeted multiplayer acceptance recorded on October 29 covers placement/deletion, complete furnishings, terrain restoration, mannequin locks, power persistence and normal-player menu restrictions. It is not comprehensive native acceptance.
 
-Sources: [test repair](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4/docs/LEGACY-TEST-REPAIR.md), [recorded results](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4/docs/LEGACY-TEST-RESULTS.json), [runner](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4/tests/run.cjs), [depth test](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4/tests/depth-coverage.py), [jacket test](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4/tests/racing-jackets.py), [final scrub](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4/docs/FINAL-SCRUB.md).
+Sources: [test repair](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/dfff6e6c3b9e9c27158c6b239af8306a20517c10/docs/LEGACY-TEST-REPAIR.md), [recorded results](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/dfff6e6c3b9e9c27158c6b239af8306a20517c10/docs/LEGACY-TEST-RESULTS.json), [runner](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/dfff6e6c3b9e9c27158c6b239af8306a20517c10/tests/run.cjs), [depth test](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/dfff6e6c3b9e9c27158c6b239af8306a20517c10/tests/depth-coverage.py), [jacket test](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/dfff6e6c3b9e9c27158c6b239af8306a20517c10/tests/racing-jackets.py), [final scrub](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/dfff6e6c3b9e9c27158c6b239af8306a20517c10/docs/FINAL-SCRUB.md).
 
 ---
-Reviewed 2026-10-29 against candidate commit [`66cf9c5`](https://github.com/TomasServo/AstroluxMotors_AutoDealer/commit/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4). This wiki describes `codex/astrolux-0.9-beta-rc`, not the older `main` branch.
+Reviewed 2026-10-29 against candidate commit [`dfff6e6`](https://github.com/TomasServo/AstroluxMotors_AutoDealer/commit/dfff6e6c3b9e9c27158c6b239af8306a20517c10). This wiki describes `codex/astrolux-0.9-beta-rc`, not the older `main` branch. The last candidate update reviewed is documentation-only; runtime checks used unchanged runtime from `66cf9c5`.
