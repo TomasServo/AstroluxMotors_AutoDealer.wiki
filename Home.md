@@ -1,10 +1,23 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/TomasServo/AstroluxMotors_AutoDealer/images/astrolux-auto-dealer-poster.png" alt="Astrolux Motors Auto Dealer Art Deco promotional poster" width="640">
-</p>
-
-**Find your next ride. Make it yours. Drive away.**
-
-Astrolux adds a car dealership to Project Zomboid. Step into a furnished glass showroom, shop at the sales screen and pick a car for your next trip.
+<table>
+<tr>
+<td valign="top">
+<h2>Find your next ride.</h2>
+<p><strong>Make it yours. Drive away.</strong></p>
+<p>Bring a car dealership to your Project Zomboid world. Step into the glass showroom and choose your next ride.</p>
+<ul>
+<li><strong>Buy a car</strong> from the sales kiosk.</li>
+<li><strong>Choose your look</strong> with available colors and extras.</li>
+<li><strong>Trade in your old ride</strong> after checking the offer.</li>
+<li><strong>Get the keys</strong> and hit the road.</li>
+</ul>
+<p><strong><a href="https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Quick-Start">Buy Your First Car →</a></strong></p>
+<p><a href="https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Test-Map">Take a Test Drive</a></p>
+</td>
+<td align="right" valign="top" width="320">
+<img src="https://raw.githubusercontent.com/wiki/TomasServo/AstroluxMotors_AutoDealer/images/astrolux-auto-dealer-poster.png" alt="Astrolux Motors Auto Dealer Art Deco promotional poster" width="320">
+</td>
+</tr>
+</table>
 
 ## What can you do?
 
