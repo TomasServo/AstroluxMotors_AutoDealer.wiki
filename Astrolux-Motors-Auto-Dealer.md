@@ -1,9 +1,9 @@
 <table>
 <tr>
-<td valign="top">
-<h2>Find your next ride.</h2>
+<td valign="top" width="55%">
+<h3>Find your next ride.</h3>
 <p><strong>Make it yours. Drive away.</strong></p>
-<p>Bring a car dealership to your Project Zomboid world. Step into the glass showroom and choose your next ride.</p>
+<p>Step into the glass showroom and choose your next ride in Project Zomboid.</p>
 <ul>
 <li><strong>Buy a car</strong> from the sales kiosk.</li>
 <li><strong>Choose your look</strong> with available colors and extras.</li>
@@ -13,8 +13,8 @@
 <p><strong><a href="https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Quick-Start">Buy Your First Car →</a></strong></p>
 <p><a href="https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Test-Map">Take a Test Drive</a></p>
 </td>
-<td align="right" valign="top" width="320">
-<img src="https://raw.githubusercontent.com/wiki/TomasServo/AstroluxMotors_AutoDealer/images/astrolux-auto-dealer-poster.png" alt="Astrolux Motors Auto Dealer Art Deco promotional poster" width="320">
+<td align="right" valign="middle" width="45%">
+<img src="https://raw.githubusercontent.com/wiki/TomasServo/AstroluxMotors_AutoDealer/images/astrolux-auto-dealer-poster.png" alt="Astrolux Motors Auto Dealer Art Deco promotional poster" width="420">
 </td>
 </tr>
 </table>
