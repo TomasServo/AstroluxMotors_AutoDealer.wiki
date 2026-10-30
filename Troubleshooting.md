@@ -30,7 +30,7 @@ Check your personal volume, mute button and game sound settings. The owner may a
 
 ## I can't see the demo
 
-Enable both Astrolux mods in **New Game → Choose Mods**, click **Accept**, and let the game finish reloading. See [Try the Demo](Test-Map).
+Enable both Astrolux mods in **New Game → Choose Mods**, click **Accept**, and let the game finish reloading. See [Take a Test Drive](Test-Map).
 
 ## I can't change delivery areas
 

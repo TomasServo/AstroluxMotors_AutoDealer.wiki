@@ -19,7 +19,7 @@ The cars shown in the tower are decorations. The cars you can buy are listed on 
 
 **[Buy your first car →](Quick-Start)**
 
-[Shopping, selling and music](Player-Guide) · [Try the demo](Test-Map) · [Need help?](Troubleshooting)
+[Shopping, selling and music](Player-Guide) · [Take a Test Drive](Test-Map) · [Need help?](Troubleshooting)
 
 Setting up a world or server? [Start here](Owner-and-Admin-Guide).
 

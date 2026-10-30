@@ -3,7 +3,7 @@
 - [Meet Astrolux](Home)
 - [Buy Your First Car](Quick-Start)
 - [Shopping, Selling & Music](Player-Guide)
-- [Try the Demo](Test-Map)
+- [Take a Test Drive](Test-Map)
 - [Need Help?](Troubleshooting)
 
 **For world and server owners**

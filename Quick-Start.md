@@ -19,4 +19,4 @@ The delivery area needs room for your car. If the purchase is refused, ask the o
 
 If your money is gone but your car or key is missing, **don't buy again**. Ask the server owner for help.
 
-Playing alone and need a showroom? [Try the demo](Test-Map) or [set up a dealership](Owner-and-Admin-Guide).
+Playing alone and need a showroom? [Take a Test Drive](Test-Map) or [set up a dealership](Owner-and-Admin-Guide).

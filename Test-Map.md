@@ -1,4 +1,4 @@
-# Try the Demo
+# Take a Test Drive
 
 Want to look around before setting up your own dealership? Try the furnished showroom in a single-player demo world.
 
