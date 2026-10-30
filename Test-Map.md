@@ -21,7 +21,7 @@ Quit normally to save, then use **Load** to continue the same world. Starting an
 - Request a trade-in appraisal.
 - Try the music and personal sound controls.
 
-Before shopping, you may need to set a place for cars to appear and give your test character some cash. Follow the [owner guide](Owner-and-Admin-Guide) to set the delivery area. Demo gameplay and save/reload are still being tested. This demo does not automatically create a multiplayer showroom.
+The current beta prepares two delivery areas and gives each character $25,000 once for test purchases. Your later delivery-zone changes are kept. Demo gameplay and save/reload are still being tested. This demo does not automatically create a multiplayer showroom.
 
 ## Load the included saved world instead
 

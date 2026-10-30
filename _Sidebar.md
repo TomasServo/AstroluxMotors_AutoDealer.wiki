@@ -6,6 +6,10 @@
 - [Take a Test Drive](Test-Map)
 - [Need Help?](Troubleshooting)
 
-**For world and server owners**
+**Server Admins**
 
-- [Set Up a Dealership](Owner-and-Admin-Guide)
+- [Admin Menu](Owner-and-Admin-Guide)
+- [Install on Your Server](Admin-Installation)
+- [Set Up the Showroom](Admin-Showroom)
+- [Run the Dealership](Admin-Settings)
+- [Maintenance & Recovery](Admin-Maintenance)

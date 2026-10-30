@@ -1,60 +1,21 @@
-# Owner & Admin Guide
+# Server Admins — Run Your Dealership
 
-This page is for people setting up their own world or server. If you just want to buy a car, use [Buy Your First Car](Quick-Start).
+Give your players a place to shop for their next ride. Follow these guides in order when opening your first Astrolux dealership.
 
-## Install the mod
+| Guide | What you will do |
+| --- | --- |
+| [1. Install on Your Server](Admin-Installation) | Choose the right package, enable the mod and prepare clients |
+| [2. Set Up the Showroom](Admin-Showroom) | Place the tower, supply power and mark delivery spaces |
+| [3. Run the Dealership](Admin-Settings) | Choose stock, prices, trade-in rules, music and banking |
+| [4. Maintenance & Recovery](Admin-Maintenance) | Update safely, solve failed purchases and recover trade-ins |
 
-Use the Astrolux 0.9 beta package with Project Zomboid **42.21.0**. Later game versions may need compatibility checks.
+## Before opening for business
 
-1. Close the game and back up your save and any existing Astrolux mod.
-2. Copy the package's `PZ_TSB_AstroluxStructure` folder into your `Zomboid/mods` folder.
-3. Enable **Astrolux Motors Auto Dealer** in the game.
-4. Try it in a spare world first. Do not enable two copies of the same mod.
+- Join with an **admin** account and finish showroom and delivery setup.
+- Join with an ordinary player account and check that shopping works and admin controls stay hidden.
+- Buy a supported car with cash. Check the price, car, key and empty cargo.
+- Try a trade-in and check that the car is removed and the correct money is paid.
+- Restart the test server and check the showroom, power and saved settings.
+- If using vehicle packs or banking, test those separately before allowing players to use them.
 
-You do not need TSB Core or a bank mod. On a server, everyone needs the same mod version. Setup requires **admin** access; in single-player, you are the owner.
-
-## Place or remove a showroom
-
-Choose **Place Astrolux Tower...** from the ground menu. Use a clear **13 × 13** site, stand outside it and within 30 tiles, then review the preview and confirm. Existing objects are not cleared for you.
-
-To remove a showroom, choose **Delete Nearby Astrolux Tower...** and review the confirmation. If placement is interrupted, use **Inspect Held Astrolux Placements** before attempting another placement.
-
-## Configure delivery
-
-1. Open a kiosk and select **Delivery Zone**.
-2. Select two corners of the delivery rectangle.
-3. Choose one of eight facing directions.
-4. Inspect the area and arrow preview.
-5. Adjust car/row spacing and optional border or zone-number display as needed.
-
-Keep the area loaded, clear and large enough for the selected vehicles. Set up each kiosk separately. Deleting a zone does not remove vehicles already there.
-
-## Set prices and availability
-
-Open **Admin → Vehicle prices**, select a vehicle family, then a variant.
-
-- Set a family price to price the group.
-- Give a particular version its own price when it should cost more or less.
-- Enable or disable the vehicles you want to offer.
-- Choose fixed prices, or demand pricing that changes prices based on demand.
-- Check the extra cost of colors, designs and accessories.
-
-Request fresh quotes after changing prices or availability.
-
-## Configure trade-ins
-
-In the buyback settings, turn trade-ins on or off. Choose how much of a car's value to offer, how damage lowers the offer and how many parts must still be fitted. Choose whether the player needs a key and whether hotwired cars are allowed. You can also choose whether the battery counts in the parts check.
-
-Try an appraisal for each vehicle you intend to support before opening the dealership to players.
-
-## Set sound and showroom options
-
-Adjust world volume and enablement for purchase sounds, music and doors. Players can reduce or mute sound personally. New showrooms start with automatic doors and locked mannequin outfits; existing explicit settings are retained.
-
-## Cash and optional banking
-
-Cash works without a bank mod. To offer banking, install a compatible provider separately and follow the package's `README-ADMIN-BANKING.txt` guide. Astrolux does not install a bank for you.
-
-## Handle a failed purchase
-
-Check the purchase record, money, car and key before trying to fix a failed purchase. Cancelling an order does **not** automatically refund money or remove a vehicle. Preserve a backup before resolving uncertain transactions.
+These instructions cover the **0.9 beta** package. Multiplayer is still experimental: try the setup on a backed-up test server before using your main world. Single-player owners can use the same showroom controls without debug mode.
