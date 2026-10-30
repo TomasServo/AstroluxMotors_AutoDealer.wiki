@@ -1,5 +1,9 @@
 # Astrolux Motors Auto Dealer
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/TomasServo/AstroluxMotors_AutoDealer/images/astrolux-auto-dealer-poster.png" alt="Astrolux Motors Auto Dealer Art Deco promotional poster" width="640">
+</p>
+
 **Find your next ride. Make it yours. Drive away.**
 
 Astrolux adds a car dealership to Project Zomboid. Step into a furnished glass showroom, shop at the sales screen and pick a car for your next trip.
@@ -14,6 +18,11 @@ Astrolux adds a car dealership to Project Zomboid. Step into a furnished glass s
 - **Set up your own dealership:** owners choose prices, cars for sale and where purchases appear.
 
 The cars shown in the tower are decorations. The cars you can buy are listed on the sales screen.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/TomasServo/AstroluxMotors_AutoDealer/images/astrolux-showroom.png" alt="Astrolux glass showroom artwork with furnished ground floor and decorative car-display tower" width="480">
+  <br><em>The Astrolux showroom — promotional artwork.</em>
+</p>
 
 ## Ready to play?
 
