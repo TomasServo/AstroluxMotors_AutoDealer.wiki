@@ -1,34 +1,22 @@
-# Quick Start
+# Buy Your First Car
 
-## 1. Install and enable
+Joining a server with Astrolux? Ask the server owner where the dealership is. You do not need to build one yourself.
 
-Use Project Zomboid **Build 42.21.0** and the matching Astrolux 0.9 beta package. Later game builds may need compatibility checks.
+## Let's go shopping
 
-With the game closed, back up your existing mod and save. Copy the package's `PZ_TSB_AstroluxStructure` folder into your `Zomboid/mods` folder, then enable **Astrolux Motors Auto Dealer** in the game. Avoid enabling duplicate local and Workshop copies.
+1. **Visit the showroom.** Open a sales kiosk—the screen you use to shop.
+2. **Pick a car.** Open **Vehicles** and choose the car and version you like.
+3. **Choose your look.** Pick an offered color and any extras you want.
+4. **Check the price.** Choose cash, then ask for a **quote**. A quote tells you the total price before you buy.
+5. **Buy it.** If the price looks right, confirm within **60 seconds**.
+6. **Find your ride.** Check the delivery area and your inventory for the matching key.
 
-No TSB Core or banking mod is required. Start in a disposable world, or [try the demo](Test-Map).
+Some servers also offer bank payments. You only see that choice when the owner has set it up.
 
-## 2. Place your showroom
+## Car didn't arrive?
 
-As the single-player owner or multiplayer admin:
+The delivery area needs room for your car. If the purchase is refused, ask the owner to check the area, then get a new quote. It will not arrive later on its own.
 
-1. Find a clear **13 × 13** site.
-2. Right-click the ground and choose **Place Astrolux Tower...**.
-3. Stand outside the footprint and within 30 tiles.
-4. Review the preview and confirm.
+If your money is gone but your car or key is missing, **don't buy again**. Ask the server owner for help.
 
-## 3. Power the kiosk
-
-Make sure the kiosk has a working electricity supply before shopping. If its screen is black, check power first.
-
-## 4. Set the delivery area
-
-Open the kiosk and select **Delivery Zone**. Choose two corners and a vehicle-facing direction, then check the preview. Leave enough clear space for the vehicle. Configure each kiosk separately.
-
-## 5. Buy your first car
-
-Open **Vehicles**, choose a vehicle and variant, select an offered color and any compatible accessories, then request a quote. Review the price and confirm within **60 seconds**.
-
-Check your delivered vehicle and matching key. Delivery space must be loaded and clear at purchase time; blocked purchases do not automatically deliver later.
-
-[Continue to the Player Guide](Player-Guide)
+Playing alone and need a showroom? [Try the demo](Test-Map) or [set up a dealership](Owner-and-Admin-Guide).

@@ -1,24 +1,26 @@
 # Astrolux Motors Auto Dealer
 
-Build a dealership, browse vehicles, customize your purchase and trade in your old car—all from an Astrolux sales kiosk.
+**Find your next ride. Make it yours. Drive away.**
 
-## Features
+Astrolux adds a car dealership to Project Zomboid. Step into a furnished glass showroom, shop at the sales screen and pick a car for your next trip.
 
-- **Furnished glass showroom** with a decorative vehicle tower and automatic sliding doors.
-- **Vehicle shopping** organized by family and variant.
-- **Colors and accessories** for supported vehicles.
-- **Trade-ins** with individual appraisals and a combined offer.
-- **Flexible pricing** with owner-set prices and optional demand pricing.
-- **Delivery zones** with previews and eight vehicle-facing directions.
-- **Cash purchases**, plus optional compatible banking.
-- **Showroom music and sound controls** with personal volume and mute.
+## What can you do?
 
-## Get started
+- **Shop for a car:** browse the vehicles your world has available.
+- **Make it yours:** choose from the colors and extras offered for your car.
+- **Sell your old ride:** see what the dealer will pay before you accept.
+- **Get your keys:** bought cars come with a matching key and an empty trunk.
+- **Enjoy the showroom:** automatic sliding doors, furniture, music and a tall car display bring the dealership to life.
+- **Set up your own dealership:** owners choose prices, cars for sale and where purchases appear.
 
-- [Quick Start](Quick-Start) — install, place the showroom and buy your first car.
-- [Player Guide](Player-Guide) — shopping, customization, trade-ins and music.
-- [Owner & Admin Guide](Owner-and-Admin-Guide) — placement, delivery zones and dealership settings.
-- [Try the Demo](Test-Map) — explore the showroom in single-player.
-- [Troubleshooting](Troubleshooting) — quick fixes for common problems.
+The cars shown in the tower are decorations. The cars you can buy are listed on the sales screen.
 
-These guides cover the 0.9 beta package. Multiplayer is experimental.
+## Ready to play?
+
+**[Buy your first car →](Quick-Start)**
+
+[Shopping, selling and music](Player-Guide) · [Try the demo](Test-Map) · [Need help?](Troubleshooting)
+
+Setting up a world or server? [Start here](Owner-and-Admin-Guide).
+
+*These guides are for the 0.9 beta. That means the mod is still being tested, especially multiplayer.*

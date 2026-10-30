@@ -1,6 +1,17 @@
 # Owner & Admin Guide
 
-Single-player owners can configure the dealership without debug mode. Multiplayer setup requires **admin** access.
+This page is for people setting up their own world or server. If you just want to buy a car, use [Buy Your First Car](Quick-Start).
+
+## Install the mod
+
+Use the Astrolux 0.9 beta package with Project Zomboid **42.21.0**. Later game versions may need compatibility checks.
+
+1. Close the game and back up your save and any existing Astrolux mod.
+2. Copy the package's `PZ_TSB_AstroluxStructure` folder into your `Zomboid/mods` folder.
+3. Enable **Astrolux Motors Auto Dealer** in the game.
+4. Try it in a spare world first. Do not enable two copies of the same mod.
+
+You do not need TSB Core or a bank mod. On a server, everyone needs the same mod version. Setup requires **admin** access; in single-player, you are the owner.
 
 ## Place or remove a showroom
 
@@ -23,16 +34,16 @@ Keep the area loaded, clear and large enough for the selected vehicles. Set up e
 Open **Admin → Vehicle prices**, select a vehicle family, then a variant.
 
 - Set a family price to price the group.
-- Use a variant override when one version should cost more or less.
+- Give a particular version its own price when it should cost more or less.
 - Enable or disable the vehicles you want to offer.
-- Choose static pricing or demand pricing.
-- Review available finish and accessory charges.
+- Choose fixed prices, or demand pricing that changes prices based on demand.
+- Check the extra cost of colors, designs and accessories.
 
 Request fresh quotes after changing prices or availability.
 
 ## Configure trade-ins
 
-In the buyback settings, choose whether trade-ins are enabled and adjust the base percentage, damage deductions and minimum installed parts. Review battery exclusion, key requirements and hotwire policy.
+In the buyback settings, turn trade-ins on or off. Choose how much of a car's value to offer, how damage lowers the offer and how many parts must still be fitted. Choose whether the player needs a key and whether hotwired cars are allowed. You can also choose whether the battery counts in the parts check.
 
 Try an appraisal for each vehicle you intend to support before opening the dealership to players.
 
@@ -46,4 +57,4 @@ Cash works without a bank mod. To offer banking, install a compatible provider s
 
 ## Handle a failed purchase
 
-Compare the order, payment, vehicle and key before taking recovery action. Cancelling an order does **not** automatically refund money or remove a vehicle. Preserve a backup before resolving uncertain transactions.
+Check the purchase record, money, car and key before trying to fix a failed purchase. Cancelling an order does **not** automatically refund money or remove a vehicle. Preserve a backup before resolving uncertain transactions.
