@@ -6,14 +6,14 @@ A standalone Project Zomboid dealership with a furnished glass showroom, decorat
 
 ## Which version does this wiki describe?
 
-The reviewed candidate is [codex/astrolux-0.9-beta-rc](https://github.com/TomasServo/AstroluxMotors_AutoDealer/tree/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4), commit **66cf9c5**. The repository default branch, **main**, was at **1fa53b2** during review and does not contain all of these changes. Use instructions matching your package.
+The reviewed candidate is [codex/astrolux-0.9-beta-rc](https://github.com/TomasServo/AstroluxMotors_AutoDealer/tree/dfff6e6c3b9e9c27158c6b239af8306a20517c10), commit **dfff6e6**. The repository default branch, **main**, was at **1fa53b2** during review and does not contain all of these changes. Use instructions matching your package.
 
 ## Read the guides
 
 | Guide | What it covers |
 | --- | --- |
 | [Setup and Demo](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Setup-and-Demo) | Requirements, mod IDs, candidate setup and preserved save |
-| [Shopping and Trade-ins](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Shopping-and-Trade-ins) | Quotes, immediate delivery, keys, appraisals and payments |
+| [Shopping and Trade-ins](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Shopping-and-Trade%E2%80%90ins) | Quotes, immediate delivery, keys, appraisals and payments |
 | [Administration](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Administration) | Access, placement, delivery areas, pricing, sound and recovery |
 | [Optional Banking](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Optional-Banking) | Provider requirements and integration contract |
 | [Troubleshooting](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Troubleshooting) | Refused transactions, held operations, power and demo issues |
@@ -32,11 +32,11 @@ No banking mod or TSB Core is required for supported carried-cash purchases. Thi
 
 ## Validation boundary
 
-The repository records targeted multiplayer acceptance for placement/deletion, furnishings, mixed-terrain restoration, mannequin locks, municipal-power persistence and ordinary-player menu permissions. This is not comprehensive multiplayer-commerce acceptance. Fresh challenge creation/save-reload and the preserved save with the final runtime remain pending.
+The repository records targeted multiplayer acceptance for placement/deletion, furnishings, mixed-terrain restoration, mannequin locks, municipal-power persistence and ordinary-player menu permissions. This is not comprehensive multiplayer-commerce acceptance. Challenge-world startup is now recorded as user-confirmed. Demo gameplay/save-reload and the preserved save with the final runtime remain pending.
 
 The documentation review also found two failing historical asset checks; see [Development and Validation](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Development-and-Validation). No mod was installed or deployed while preparing this wiki.
 
-Sources: [candidate status](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4/docs/RELEASE-CANDIDATE-STATUS.md), [final scrub](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4/docs/FINAL-SCRUB.md), [mod metadata](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4/mods/PZ_TSB_AstroluxStructure/42/mod.info).
+Sources: [candidate status](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/dfff6e6c3b9e9c27158c6b239af8306a20517c10/docs/RELEASE-CANDIDATE-STATUS.md), [final scrub](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/dfff6e6c3b9e9c27158c6b239af8306a20517c10/docs/FINAL-SCRUB.md), [mod metadata](https://github.com/TomasServo/AstroluxMotors_AutoDealer/blob/dfff6e6c3b9e9c27158c6b239af8306a20517c10/mods/PZ_TSB_AstroluxStructure/42/mod.info).
 
 ---
-Reviewed 2026-10-29 against candidate commit [`66cf9c5`](https://github.com/TomasServo/AstroluxMotors_AutoDealer/commit/66cf9c5d0116e6c6e62dfb37e73f6bcb104838c4). This wiki describes `codex/astrolux-0.9-beta-rc`, not the older `main` branch.
+Reviewed 2026-10-29 against candidate commit [`dfff6e6`](https://github.com/TomasServo/AstroluxMotors_AutoDealer/commit/dfff6e6c3b9e9c27158c6b239af8306a20517c10). This wiki describes `codex/astrolux-0.9-beta-rc`, not the older `main` branch. The last candidate update reviewed is documentation-only; runtime checks used unchanged runtime from `66cf9c5`.
