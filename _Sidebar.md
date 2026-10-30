@@ -1,6 +1,6 @@
 **Astrolux Motors**
 
-- [Meet Astrolux](Home)
+- [Astrolux Motors Auto Dealer](Astrolux-Motors-Auto-Dealer)
 - [Buy Your First Car](Quick-Start)
 - [Shopping, Selling & Music](Player-Guide)
 - [Take a Test Drive](Test-Map)
