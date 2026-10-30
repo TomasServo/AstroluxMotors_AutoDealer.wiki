@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td valign="top" width="55%">
-<h2><i>Find your next ride.</i></h2>
+<h1><i>Find your next ride.</i></h1>
 <p><strong>Make it yours. Drive away.</strong></p>
 <p>Step into the glass showroom and choose your next ride in Project Zomboid.</p>
 <ul>
