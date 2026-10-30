@@ -1,5 +1,3 @@
-# Astrolux Motors Auto Dealer
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/TomasServo/AstroluxMotors_AutoDealer/images/astrolux-auto-dealer-poster.png" alt="Astrolux Motors Auto Dealer Art Deco promotional poster" width="640">
 </p>
