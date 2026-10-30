@@ -1,26 +1,30 @@
-# Test Map
+# Try the Demo
 
-The optional **Astrolux Test Lot (Single Player Preview)** uses mod ID `PZ_TSB_AstroluxTestMap` and the matching main dealership mod. It provides an 80 × 80 single-player demo lot.
+Explore the furnished showroom on the **80 × 80 single-player test lot**.
 
-## Start a disposable demo
+## Start the demo
 
-Enable both matching candidate mods, complete the Lua reload, then open **New Game → Choose Mods**, confirm both mods, accept and allow reload. Choose **Challenges → Next → Astrolux Motors Auto Dealer Demo**. Wait for the starting area to load and the one-time showroom construction. Quit normally and use **Load** to continue the same world.
+1. Install the matching main mod and optional test-map mod from your beta package.
+2. Enable **Astrolux Motors Auto Dealer** (`PZ_TSB_AstroluxStructure`) and **Astrolux Test Lot (Single Player Preview)** (`PZ_TSB_AstroluxTestMap`).
+3. Allow Lua to reload; restart if prompted.
+4. Open **New Game → Choose Mods**, check both mods and click **Accept**.
+5. Select **Challenges → Next → Astrolux Motors Auto Dealer Demo**.
+6. Create your character and wait for the starting area and showroom to load.
 
-Challenge-world startup is user-confirmed. Full gameplay and save/reload acceptance remain pending. The readiness helper still checks an older world name: do not assume the new challenge provides starter cash or configured delivery zones. Configure the kiosks manually where needed.
+Quit normally to save, then use **Load** to continue the same world. Starting another challenge creates another world.
 
-## Things to try and record
+## Things to try
 
-- Walk through all entrances and inspect automatic doors, glass, cutaway and furnishings.
-- Check power, then configure a clear delivery rectangle and inspect each heading.
-- Buy a supported vehicle with cash; inspect final price, configuration, empty cargo and matching key.
-- Block delivery space and confirm refusal; clear it and obtain a fresh quote.
-- Appraise supported trade-ins with valid/missing keys, damage and cargo; inspect refusal reasons and payout.
-- Test personal/world audio, save normally, reload and inspect persistence.
+- Walk through the automatic doors and explore the furnishings.
+- Browse vehicle variants, colors and accessories.
+- Configure a delivery area and buy a supported vehicle.
+- Request a trade-in appraisal.
+- Try the music and personal sound controls.
 
-Record game version, candidate commit, steps and actual result. These are test scenarios, not claims that every check passed.
+You may need to configure delivery zones and provide cash manually. Demo gameplay and save/reload are still being tested. This demo does not automatically create a multiplayer showroom.
 
-For the preserved saved-world ZIP and exact directory layout, see [Setup and Demo](Setup-and-Demo). The demo does not create/import a multiplayer world automatically.
+## Load the included saved world instead
 
+If your package includes the preserved save ZIP, close the game and extract it to a temporary folder. Copy `Saves/Sandbox/Astrolux Motors Auto Dealer` into your own `Zomboid/Saves/Sandbox` folder. Do not merge it with an existing save. Enable both matching mods and select the world under **Load**.
 
----
-Reviewed 2026-10-29 against candidate [dfff6e6](https://github.com/TomasServo/AstroluxMotors_AutoDealer/tree/dfff6e6c3b9e9c27158c6b239af8306a20517c10). These instructions describe the 0.9 beta candidate, not the older main branch. See [validation status](Development-and-Validation).
+[Quick Start](Quick-Start) · [Troubleshooting](Troubleshooting)

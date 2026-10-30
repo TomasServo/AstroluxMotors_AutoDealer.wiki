@@ -1,28 +1,49 @@
 # Owner & Admin Guide
 
-The single-player owner can configure the candidate without debug mode. Multiplayer requires the **admin** access level; client debug or moderator status alone is insufficient. Ordinary players do not receive the Delivery Zone tab.
+Single-player owners can configure the dealership without debug mode. Multiplayer setup requires **admin** access.
 
-## Setup sequence
+## Place or remove a showroom
 
-1. Place and inspect the showroom using the preview/confirmation workflow.
-2. Check kiosk power and configure independent delivery rectangles and headings.
-3. Review enabled vehicle families/variants under **Admin → Vehicle prices**.
-4. Set family prices, variant overrides and static/demand policy; review configuration charges.
-5. Configure buyback eligibility and valuation, then test supported vehicles.
-6. Set world sound levels and verify the experience from a normal player account.
+Choose **Place Astrolux Tower...** from the ground menu. Use a clear **13 × 13** site, stand outside it and within 30 tiles, then review the preview and confirm. Existing objects are not cleared for you.
 
-## Delivery, power and permissions
+To remove a showroom, choose **Delete Nearby Astrolux Tower...** and review the confirmation. If placement is interrupted, use **Inspect Held Astrolux Placements** before attempting another placement.
 
-Keep delivery areas clear and loaded. Border, zone-number visibility and spacing controls help inspect the layout. Deleting a zone does not remove vehicles. Match runtime versions across server and clients. Test power changes and normal-player permissions in a disposable world before deployment.
+## Configure delivery
 
-## Recovery
+1. Open a kiosk and select **Delivery Zone**.
+2. Select two corners of the delivery rectangle.
+3. Choose one of eight facing directions.
+4. Inspect the area and arrow preview.
+5. Adjust car/row spacing and optional border or zone-number display as needed.
 
-Use **Inspect Held Astrolux Placements** for interrupted placement. Do not repeatedly paste over partial work. For order holds, compare the receipt, money, order, vehicle and key. Supported cancellation does not refund payments, delete vehicles or change keys. A vehicle missing from loaded squares may still exist in the saved world.
+Keep the area loaded, clear and large enough for the selected vehicles. Set up each kiosk separately. Deleting a zone does not remove vehicles already there.
 
-Use **Delete Nearby Astrolux Tower...** only after checking the preview/confirmation. Targeted mixed-terrain restoration has user acceptance; this does not establish every possible site configuration.
+## Set prices and availability
 
-Full reference: [Administration](Administration), [Optional Banking](Optional-Banking), [Troubleshooting](Troubleshooting).
+Open **Admin → Vehicle prices**, select a vehicle family, then a variant.
 
+- Set a family price to price the group.
+- Use a variant override when one version should cost more or less.
+- Enable or disable the vehicles you want to offer.
+- Choose static pricing or demand pricing.
+- Review available finish and accessory charges.
 
----
-Reviewed 2026-10-29 against candidate [dfff6e6](https://github.com/TomasServo/AstroluxMotors_AutoDealer/tree/dfff6e6c3b9e9c27158c6b239af8306a20517c10). These instructions describe the 0.9 beta candidate, not the older main branch. See [validation status](Development-and-Validation).
+Request fresh quotes after changing prices or availability.
+
+## Configure trade-ins
+
+In the buyback settings, choose whether trade-ins are enabled and adjust the base percentage, damage deductions and minimum installed parts. Review battery exclusion, key requirements and hotwire policy.
+
+Try an appraisal for each vehicle you intend to support before opening the dealership to players.
+
+## Set sound and showroom options
+
+Adjust world volume and enablement for purchase sounds, music and doors. Players can reduce or mute sound personally. New showrooms start with automatic doors and locked mannequin outfits; existing explicit settings are retained.
+
+## Cash and optional banking
+
+Cash works without a bank mod. To offer banking, install a compatible provider separately and follow the package's `README-ADMIN-BANKING.txt` guide. Astrolux does not install a bank for you.
+
+## Handle a failed purchase
+
+Compare the order, payment, vehicle and key before taking recovery action. Cancelling an order does **not** automatically refund money or remove a vehicle. Preserve a backup before resolving uncertain transactions.

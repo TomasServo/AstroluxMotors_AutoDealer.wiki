@@ -1,27 +1,34 @@
 # Player Guide
 
-## Vehicles, colors and accessories
+## Buy a vehicle
 
-Open a configured, powered kiosk. Browse enabled vehicle families and individual variants. Choose only finishes and accessories offered for that vehicle. Availability depends on loaded vehicle scripts and administrator policies; the decorative tower does not supply driveable cars.
+1. Open a powered sales kiosk.
+2. Browse **Vehicles** and select a family and variant.
+3. Choose an available color or design.
+4. Add any compatible accessories offered for that vehicle.
+5. Choose carried cash or an available bank, then request a quote.
+6. Review the total and confirm within 60 seconds.
+7. Collect your vehicle and matching key.
 
-Review the final quote after changing any selection. Family prices, variant overrides, finish/accessory surcharges and demand policy can affect it. A quote lasts 60 seconds and can become invalid when policy or configuration changes.
+New vehicles arrive with empty cargo. Available vehicles and options depend on enabled vehicle mods and the owner's settings. The cars pictured in the tower are decorative.
 
-## Pay and collect
+If you change your selection or the quote expires, request a new quote. Delivery requires clear, loaded space; there is no automatic waiting queue.
 
-Carried cash works without a banking mod. A bank appears only when an eligible compatible provider is installed. Purchases require ready delivery space; they do not wait in a background queue. Inspect the car and matching key after confirmation. Ask an admin to inspect uncertain transactions before trying again.
+## Trade in a vehicle
 
-## Trade-ins
+1. Open **Trade-ins**.
+2. Select one or more vehicles and request appraisals.
+3. Review each offer and the combined total.
+4. Accept when you are happy with the payout.
 
-In **Trade-ins**, select one or more vehicles and request appraisals. Read each offer and the total before accepting. Eligibility depends on the supported appraisal profile, keys, occupancy/cargo, installed parts, damage and owner policy. Matching player-made keys can qualify. Check that removal and payout occur once; report uncertain results.
+Read any eligibility message before proceeding. Owners can require keys, limit damage or missing parts, and restrict hotwired vehicles. A matching player-made key can qualify. Unsupported vehicles may not have an appraisal.
 
-## Music
+## Adjust music and sound
 
-Personal volume and mute adjust your local listening experience within world settings. World-disabled sound cannot be enabled by personal controls. Check native game audio settings as well. Play restarts playback rather than restoring a saved seek position.
+Use the personal audio controls to change your volume or mute sounds. Check the game's audio settings too. Personal controls cannot turn on sounds disabled by the owner. **Play** starts playback again.
 
-Example: if a variant is available but its accessory is not offered, choose a supported configuration rather than assuming every accessory fits every vehicle.
+## If a transaction goes wrong
 
-Details: [Shopping and Trade-ins](Shopping-and-Trade%E2%80%90ins), [Music and Sound](Music-and-Sound).
+If money changes but the car or key is missing, stop purchasing and ask an admin to inspect the transaction. Include what happened to your money, vehicle and key.
 
-
----
-Reviewed 2026-10-29 against candidate [dfff6e6](https://github.com/TomasServo/AstroluxMotors_AutoDealer/tree/dfff6e6c3b9e9c27158c6b239af8306a20517c10). These instructions describe the 0.9 beta candidate, not the older main branch. See [validation status](Development-and-Validation).
+[Troubleshooting](Troubleshooting)
