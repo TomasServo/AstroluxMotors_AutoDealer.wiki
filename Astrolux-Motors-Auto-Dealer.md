@@ -1,6 +1,5 @@
-<table>
-<tr>
-<td valign="top" width="55%">
+<img align="right" src="https://raw.githubusercontent.com/wiki/TomasServo/AstroluxMotors_AutoDealer/images/astrolux-auto-dealer-poster.png" alt="Astrolux Motors Auto Dealer Art Deco promotional poster" width="420">
+
 <h2><i>Find your next ride.</i></h2>
 <p><strong>Make it yours. Drive away.</strong></p>
 <p>Step into the glass showroom and choose your next ride in Project Zomboid.</p>
@@ -12,12 +11,7 @@
 </ul>
 <p><strong><a href="https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Quick-Start">Buy Your First Car →</a></strong></p>
 <p><a href="https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Test-Map">Take a Test Drive</a></p>
-</td>
-<td align="right" valign="middle" width="45%">
-<img src="https://raw.githubusercontent.com/wiki/TomasServo/AstroluxMotors_AutoDealer/images/astrolux-auto-dealer-poster.png" alt="Astrolux Motors Auto Dealer Art Deco promotional poster" width="420">
-</td>
-</tr>
-</table>
+<br clear="all">
 
 ## What can you do?
 
