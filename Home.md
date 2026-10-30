@@ -8,7 +8,18 @@ A standalone Project Zomboid dealership with a furnished glass showroom, decorat
 
 The reviewed candidate is [codex/astrolux-0.9-beta-rc](https://github.com/TomasServo/AstroluxMotors_AutoDealer/tree/dfff6e6c3b9e9c27158c6b239af8306a20517c10), commit **dfff6e6**. The repository default branch, **main**, was at **1fa53b2** during review and does not contain all of these changes. Use instructions matching your package.
 
-## Read the guides
+## Start here
+
+**[Quick Start: install, place, power, configure delivery and buy your first car](Quick-Start)**
+
+- [Player Guide](Player-Guide)
+- [Owner & Admin Guide](Owner-and-Admin-Guide)
+- [Capabilities](Capabilities)
+- [Compatibility & Requirements](Compatibility-and-Requirements)
+- [Test Map](Test-Map)
+- [Validation and Planned Work](Validation-and-Planned-Work)
+
+## Detailed reference guides
 
 | Guide | What it covers |
 | --- | --- |

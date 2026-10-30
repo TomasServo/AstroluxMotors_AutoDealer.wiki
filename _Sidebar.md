@@ -1,14 +1,30 @@
-**Astrolux Motors • 0.9 beta candidate**
+# Astrolux Motors Auto Dealer
 
-- [Home](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Home)
-- [Setup and Demo](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Setup-and-Demo)
-- [Shopping and Trade-ins](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Shopping-and-Trade%E2%80%90ins)
-- [Administration](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Administration)
-- [Optional Banking](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Optional-Banking)
-- [Troubleshooting](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Troubleshooting)
-- [Development and Validation](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Development-and-Validation)
-- [Changes and Licensing](https://github.com/TomasServo/AstroluxMotors_AutoDealer/wiki/Changes-and-Licensing)
+- [Home](Home)
+- [Quick Start](Quick-Start)
+- [Player Guide](Player-Guide)
+- [Owner & Admin Guide](Owner-and-Admin-Guide)
+- [Capabilities](Capabilities)
+- [Troubleshooting](Troubleshooting)
+- [Compatibility & Requirements](Compatibility-and-Requirements)
+- [Test Map](Test-Map)
+- [Validation and Planned Work](Validation-and-Planned-Work)
 
-[Repository](https://github.com/TomasServo/AstroluxMotors_AutoDealer) · [Report an issue](https://github.com/TomasServo/AstroluxMotors_AutoDealer/issues)
+## Feature reference
 
-Workshop hold; multiplayer experimental.
+- [Vehicles and Pricing](Vehicles-and-Pricing)
+- [Colors and Accessories](Colors-and-Accessories)
+- [Delivery and Keys](Delivery-and-Keys)
+- [Trade-ins](Trade-ins)
+- [Cash and Optional Banking](Cash-and-Banking)
+- [Music and Sound](Music-and-Sound)
+- [Showroom and Placement](Showroom-and-Placement)
+
+## Detailed guides
+
+- [Setup and Demo](Setup-and-Demo)
+- [Administration](Administration)
+- [Shopping and Trade-ins](Shopping-and-Trade%E2%80%90ins)
+- [Optional Banking](Optional-Banking)
+- [Development and Validation](Development-and-Validation)
+- [Changes and Licensing](Changes-and-Licensing)
